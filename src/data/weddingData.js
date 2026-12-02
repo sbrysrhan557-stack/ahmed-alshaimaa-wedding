@@ -55,7 +55,7 @@ export const weddingData = {
     )}`,
   },
   families: {
-    list: ['عائلات أبو سالم', 'عائلات أبو صالح'],
+    list: ['عائلات أبو سالم', 'عائلات أبو صالحه'],
     invitationNote: 'نأمل حضوركم ومشاركتكم فرحتنا، شاكرين لكم تلبية دعوتنا.',
   },
   footer: {
@@ -63,7 +63,7 @@ export const weddingData = {
     blessing: 'بارك الله لنا وبارك علينا وجمع بيننا في خير.',
   },
   audio: {
-    src: 'public\\music\\wedding-music.mp3',
+    src: '\\music\\wedding-music.mp3',
     fallbackNote: 'لإضافة الموسيقى، يرجى تشغيل الصوت من جهازك.',
   },
 };
